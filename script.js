@@ -70,7 +70,7 @@ function savedNotes(note) {
     .then((data) => alert("Successfully Submitted 🚀"));
 }
 
-// it shows on the UI
+// it shows on the UIgit 
 
 function renderNote(noteData) {
   const note = document.createElement("div");

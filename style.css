@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #f3f4f6;
+  background: #113e98;
   padding: 40px;
 }
 
@@ -20,6 +20,7 @@ header {
   justify-content: space-between;
   align-items: center;
   margin-bottom: 30px;
+  color: white;
 }
 
 header h1 {
@@ -36,9 +37,9 @@ header h1 {
   transition: 0.4s all;
 }
 
-#addNote:hover{
-    transform: scale(1.1);
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+#addNote:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 .notes {
