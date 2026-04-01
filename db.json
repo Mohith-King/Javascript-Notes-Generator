@@ -1,10 +1,4 @@
 {
-  "users": [
-    {
-      "title": "Mohith",
-      "Desc": "mohisahdf",
-      "id": "8W911eSy-nE"
-    }
-  ],
+  "users": [],
   "$schema": "./node_modules/json-server/schema.json"
 }
