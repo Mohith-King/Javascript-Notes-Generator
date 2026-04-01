@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  padding: 40px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+#addNote {
+  padding: 10px 20px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.4s all;
+}
+
+#addNote:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.note {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+}
+
+.note textarea {
+  border: none;
+  resize: none;
+  outline: none;
+  height: 90px;
+  font-size: 14px;
+  padding: 5px 6px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.title:focus {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.mainbtn {
+  margin-top: 25px;
+}
+
+.title {
+  padding: 6px 5px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+}
+
+.note .delbtn,
+.savebtn {
+  border: none;
+  background: #ef4444;
+  color: white;
+  padding: 8px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  transition: 0.4s all;
+}
+
+.delbtn:hover,
+.savebtn:hover {
+  background-color: #960101;
+  transform: scale(1.05);
+}
+
+.note .delbtn {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+}
+
+.note .savebtn {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
